@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Product List</title>
+</head>
+<body>
+<h1>Available Products</h1>
+<ul>
+    {#for p in products}
+        <li>{p.name} — ${p.price} (Stock: {p.stock})</li>
+    {/for}
+</ul>
+</body>
+</html>
